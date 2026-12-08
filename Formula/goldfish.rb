@@ -5,8 +5,8 @@ class Goldfish < Formula
   # arm64 macOS 在下面的 on_macos > on_arm 中覆盖为预编译二进制。
   # 注：Homebrew 规则下只有 on_macos/on_arm 能覆盖 url，on_intel/on_linux 不能，
   # 故顶层必须用跨平台成立的源码包，arm64 二进制走覆盖。
-  url "https://github.com/MoganLab/goldfish/archive/refs/tags/v18.11.75.tar.gz"
-  sha256 "cee4c8bbb9f9dc1347cd7ebb6138df24b51fd83ae472e06e34f35c2311bb4b52"
+  url "https://github.com/MoganLab/goldfish/archive/refs/tags/v18.11.76.tar.gz"
+  sha256 "5a82007e9e698b7da1bbfa441d0c52c20b1bd1ba51cc15d9ec7ca6623967d5db"
   license "Apache-2.0"
 
   # 让 brew 用 GitHub 最新 release 来探测版本。
@@ -22,8 +22,8 @@ class Goldfish < Formula
   # Intel Mac 在同一 block 的 on_intel 里声明从源码编译所需的构建依赖。
   on_macos do
     on_arm do
-      url "https://github.com/MoganLab/goldfish/releases/download/v18.11.75/goldfish-scheme-arm64-v18.11.75-darwin.tar.gz"
-      sha256 "5da084906551b92c1b2c51c0f0353cf3abaa3c77b222098476f5bb6ee914001e"
+      url "https://github.com/MoganLab/goldfish/releases/download/v18.11.76/goldfish-scheme-arm64-v18.11.76-darwin.tar.gz"
+      sha256 "231b248e07a69947eabb4e9ab3340cb93ecda28c77eb09d71b4713adf7f680dc"
     end
     on_intel do
       depends_on "cmake" => :build # 用于编译 cpr, json_schema_validator 等依赖
